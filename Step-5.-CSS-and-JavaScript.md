@@ -105,4 +105,4 @@ We can also nest these key/value pairs in a bigger key/value pair:<br />
 <img src="https://github.com/ibmstem4girls/constellations/blob/master/wiki-files/kvpair5.png" width="500">
 
 <br /><br />
-See [https://github.com/ibmstem4girls/constellations/wiki/5.-Using-JSON-Generator](https://github.com/ibmstem4girls/constellations/wiki/5.-Using-JSON-Generator) to learn how to use the JSON generator to create your stars.
+See [https://github.com/ibmstem4girls/constellations/wiki/Step-6.-Using-the-JSON-generator](https://github.com/ibmstem4girls/constellations/wiki/Step-6.-Using-the-JSON-generator) to learn how to use the JSON generator to create your stars.
