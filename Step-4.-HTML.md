@@ -62,4 +62,4 @@ Like a juicy hamburger, HTML needs and opening and closing tag (the buns) to hol
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Displays a picture in the web page.
 
 <br /><br />
-To learn more about HTML, check out [http://www.webmonkey.com/2010/02/html_cheatsheet/](http://www.webmonkey.com/2010/02/html_cheatsheet/).
+To learn more about HTML, check out [http://www.wired.com/2010/02/html_cheatsheet/](https://www.wired.com/2010/02/html_cheatsheet/).
