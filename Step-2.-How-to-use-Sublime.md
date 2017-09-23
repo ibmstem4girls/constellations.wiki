@@ -21,7 +21,7 @@ You will notice there is a number at the left of every line. This is the **line 
 # Viewing changes to your code
 Before you can view any changes to your code you need to **save** the file. You can do this one of two ways:<br />
 1. From the toolbar at the top of the screen/window, select **File** then **Save**.
-2. Press **Command + S** (Mac) or **Cntl + S** (Windows).
+2. Press **Command + S** (Mac) or **Ctrl + S** (Windows).
 
 _**NOTE:** Regardless of whether your changes are to the CSS or JavaScript your HTML file uses or the HTML file itself, you always need to open the HTML file that interacts with the file you changed to view the changes. The HTML file drives your whole web page._
 
