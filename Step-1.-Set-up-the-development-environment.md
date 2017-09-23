@@ -1,4 +1,4 @@
-# Setup the text editor
+# Set up the text editor
 1. Go to [https://www.sublimetext.com](https://www.sublimetext.com).
 2. Click the **Download tab** at the top of the page.
 3. Select the download package for your computer (Mac or Windows).
