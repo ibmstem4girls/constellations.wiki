@@ -84,7 +84,7 @@ The result:<br />
 <img src="https://github.com/ibmstem4girls/constellations/blob/master/wiki-files/cssexample3.png">
 
 <br /><br />
-To learn more about CSS, check out [http://www.webmonkey.com/2010/02/css-properties/](http://www.webmonkey.com/2010/02/css-properties/).
+To learn more about CSS, check out [https://www.w3schools.com/cssref/default.asp](https://www.w3schools.com/cssref/default.asp).
 
 # JavaScript Elements
 JavaScript is a widely used programming language, which adds functionality and interaction to web pages. Any web page you see today most likely uses JavaScript. This is the brain of our webpage!
