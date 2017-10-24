@@ -26,28 +26,6 @@ browser. Ensure your changes are there.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_**TIP:** Choose a common colour, such as pink or blue, and then try one less common, such as lilac._
 3. Save the **main.css** file and refresh your browser to view your changes.
 
-# Edit the JavaScript elements to update the functionality of the page
-## Generate JSON data for your constellation
-1. Navigate into folder called “json-generator”.
-2. Double click on **json-generator.html** to open in the browser.
-3. Choose the constellation name and enter the (x,y) coordinates for
-your **first star**, the colour, and the number of spikes.
-4. Click on “Add Star”.
-5. Repeat step 3-4 until all stars are added.
-
-<p>
-You should see something like this in the box below. Notice that as you add more stars, you have one “info chunk” for each star, grouped in {}.<br />
-<img src="https://github.com/ibmstem4girls/constellations/blob/master/wiki-files/jsonexample.png" width="864">
-
-## Fix any mistakes
-If you make a mistake, you can delete the star.<br />
-1. Find the Star ID to delete from the code:<br />
-<img src="https://github.com/ibmstem4girls/constellations/blob/master/wiki-files/mistake1.png" width="358"><br />
-2. Copy the ID name into top right box and press “Delete Star”:<br />
-<img src="https://github.com/ibmstem4girls/constellations/blob/master/wiki-files/mistake2.png" width="543"><br />
-
-
-
 # Generate JSON data
 To generate JSON data for your constellation:<br />
 1. Navigate into folder called “json-generator”.
